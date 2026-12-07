@@ -1,0 +1,263 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    min-height: 100vh;
+}
+
+/* PANEL PRINCIPAL */
+
+.dashboard {
+    max-width: 1250px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+.dashboard header {
+    background: linear-gradient(135deg, #1e293b, #172554);
+    padding: 35px;
+    border-radius: 18px;
+    border: 1px solid #334155;
+    border-left: 6px solid #f97316;
+    margin-bottom: 25px;
+}
+
+.dashboard header h1 {
+    font-size: 34px;
+    color: #fb923c;
+    margin-bottom: 8px;
+}
+
+.dashboard header p {
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+.dashboard section {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    margin-bottom: 30px;
+}
+
+.dashboard section h2 {
+    color: #f8fafc;
+    margin-bottom: 12px;
+}
+
+.dashboard section p {
+    color: #94a3b8;
+    margin-top: 6px;
+}
+
+.dashboard > h2 {
+    color: #f8fafc;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+/* TARJETAS */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.dashboard-card {
+    display: block;
+    background: #1e293b;
+    padding: 28px;
+    min-height: 145px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    border-color: #f97316;
+    background: #273449;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.dashboard-card h3 {
+    color: #fb923c;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    color: #cbd5e1;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+/* PIE DE PAGINA */
+
+.dashboard footer {
+    margin-top: 35px;
+    padding: 20px 0;
+    text-align: right;
+    border-top: 1px solid #334155;
+}
+
+.dashboard footer a {
+    display: inline-block;
+    background: #f97316;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.dashboard footer a:hover {
+    background: #ea580c;
+}
+
+/* FORMULARIOS Y TABLAS */
+
+input, select, textarea {
+    background: #0f172a;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+    padding: 11px;
+    border-radius: 7px;
+    margin: 5px 0;
+    max-width: 100%;
+}
+
+label {
+    display: inline-block;
+    margin-top: 10px;
+    color: #cbd5e1;
+}
+
+button {
+    background: #f97316;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #ea580c;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #334155;
+    color: #fb923c;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #334155;
+    color: #e2e8f0;
+}
+
+tr:hover {
+    background: #273449;
+}
+
+a {
+    color: #fb923c;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* INICIO DE SESION */
+
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.login-container h1 {
+    color: #fb923c;
+    margin-bottom: 10px;
+}
+
+.login-container p {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.login-container input {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.login-container button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.error-message {
+    color: #fca5a5;
+    background: #7f1d1d;
+    padding: 10px;
+    border-radius: 7px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    .dashboard {
+        padding: 20px 15px;
+    }
+
+    .dashboard header h1 {
+        font-size: 27px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
